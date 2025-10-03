@@ -1,0 +1,73 @@
+:root {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #6366f1;
+  --radius: 16px;
+  --max-width: 720px;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", Inter, sans-serif;
+  background: linear-gradient(180deg, #0f172a, #1e293b);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: auto;
+  padding: 24px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.header h1 {
+  font-size: 2.2rem;
+  color: var(--accent);
+  margin: 0;
+}
+.tagline {
+  font-size: 1rem;
+  color: var(--muted);
+}
+.effective {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.card {
+  background: var(--card);
+  padding: 20px;
+  margin: 16px 0;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+}
+.card h2 {
+  margin-top: 0;
+  font-size: 1.3rem;
+  color: #f1f5f9;
+}
+.card p {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.contact a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
